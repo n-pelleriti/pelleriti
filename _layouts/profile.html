@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include head/icons.html %}
   <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.name }}</title>
   <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
   {% if page.layout == 'article' %}
