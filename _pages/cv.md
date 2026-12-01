@@ -9,6 +9,8 @@ permalink: /cv/
 
 # Curriculum vitae
 
+[Download my academic CV (PDF, 2 pages)](/files/cv_webpage.pdf)
+
 Education
 ------
 * **Ph.D. in Mathematics**, Technical University of Berlin (2025 - Present)

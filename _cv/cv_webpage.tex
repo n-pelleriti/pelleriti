@@ -1,0 +1,83 @@
+% Compile with: pdflatex cv_webpage.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[a4paper,margin=21mm,top=18mm,bottom=20mm,footskip=10mm]{geometry}
+\usepackage{xcolor,tabularx,array,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{18232B}
+\definecolor{accent}{HTML}{24556B}
+\hypersetup{colorlinks=true,urlcolor=accent,pdftitle={Nico Pelleriti | Academic CV},pdfauthor={Nico Francesco Pelleriti},pdflang={en}}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\fancyfoot[L]{\sffamily\footnotesize Nico Pelleriti \enspace/\enspace Academic CV}
+\fancyfoot[R]{\sffamily\footnotesize December 2026 \enspace/\enspace \thepage}
+\newcommand{\cvsection}[1]{\par\addvspace{13pt}{\color{accent}\hrule height .6pt}\vspace{5pt}{\sffamily\bfseries\large #1}\par\nobreak\vspace{4pt}}
+\newcommand{\entry}[3]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}>{\sffamily\small\color{accent}}p{29mm}>{\raggedright\arraybackslash}X@{}}
+    #1 & \textbf{#2}\newline #3
+  \end{tabularx}\par\vspace{3pt}}
+\newcommand{\paper}[5]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}>{\sffamily\small\color{accent}}p{15mm}>{\raggedright\arraybackslash}X@{}}
+    #1 & \href{#2}{\textbf{#3}}\newline #4\newline\emph{#5}
+  \end{tabularx}\par\vspace{3pt}}
+\newcommand{\me}{\textbf{N. Pelleriti}}
+\begin{document}
+\color{ink}\raggedright
+{\sffamily\bfseries\fontsize{29}{32}\selectfont Nico Francesco Pelleriti}\par
+\vspace{4pt}
+{\sffamily\large PhD student in mathematics}\par
+\vspace{3pt}
+iol.LEARN, Zuse Institute Berlin and Technische Universität Berlin\par
+\href{mailto:pelleriti@zib.de}{pelleriti@zib.de} \enspace·\enspace
+\href{https://www.pelleriti.org/}{pelleriti.org} \enspace·\enspace
+\href{https://scholar.google.com/citations?user=Vys0P9MAAAAJ}{Google Scholar}
+
+\cvsection{Research interests}
+My research focuses on agentic AI and optimization. In particular, I am interested in open-endedness in scientific discovery. How can we build agents that pursue questions we didn’t think to ask and teach us what they learn?
+
+\cvsection{Education}
+\entry{2025–present}{PhD in Mathematics \normalfont · Technische Universität Berlin}{Advisor: \href{https://www.pokutta.com/}{Prof. Sebastian Pokutta}. Research with iol.LEARN at Zuse Institute Berlin.}
+\entry{2024–2025}{MSc in Mathematics \normalfont · Technische Universität Berlin}{Berlin Mathematical School, Phase I. Thesis on learning-augmented border basis computations. Grade: 1.0.}
+\entry{2021–2024}{BSc in Mathematics \normalfont · Technische Universität Berlin}{Thesis on approximate vanishing ideals in neural network latent spaces. Minor in computer science. Grade: 1.1.}
+
+\cvsection{Research experience and supervision}
+\entry{2025–present}{Doctoral researcher \normalfont · iol.LEARN}{\href{https://iol.zib.de/project/agentmath.html}{AgentMath, MATH+}. I study how AI agents choose experiments and produce mathematical results that researchers can check. I lead a collaboration with Prof. Bo Han’s group at Hong Kong Baptist University.}
+\entry{2023–2025}{Student researcher \normalfont · Zuse Institute Berlin}{Worked on learning-augmented methods in computational algebra, including vanishing ideals and transformer oracles for border basis algorithms.}
+\entry{Supervision}{Student research \normalfont · AI for mathematics}{Supervised two bachelor’s students and one master’s student working on agentic AI and machine learning for mathematics.}
+
+\cvsection{Selected talks}
+\entry{Oct 2026}{What do we do with AI @ ZIB?}{NVIDIA watchparty at NHR@ZIB, Berlin.}
+\entry{Sep 2026}{Workflow Selection for Lean Formalization}{IOL at the Speinshart Scientific Center for AI and SuperTech, Speinshart.}
+\entry{Jul 2026}{Frontier Systems for Scientific Discovery at Scale}{Research seminar, Hong Kong Baptist University, Hong Kong.}
+\entry{Jul 2026}{The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning}{AI4Research Workshop at ICML, Seoul. Oral presentation.}
+\entry{Apr 2026}{Towards Open-Ended Scientific Discovery with Agentic AI}{Research seminar, Zuse Institute Berlin, Berlin.}
+
+\newpage
+\cvsection{Selected publications and preprints}
+\paper{2026}{https://openreview.net/forum?id=yhKgvPCc2w}{Zero: A Meta-Agent for Mathematical Research}{\me, K. Mundinger, M. Zimmer, S. Pokutta.}{NeurIPS · MATH-AI Workshop.}
+\paper{2026}{https://openreview.net/forum?id=1Va7bcbAUJ}{CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research}{\me, N. Kraus, A. May, S. Pokutta.}{NeurIPS · SaTQuML Workshop, oral.}
+\paper{2026}{https://arxiv.org/abs/2605.20086}{What Do Evolutionary Coding Agents Evolve?}{\me, S. H. Nelaturu, Z. Zhou, Z. Li, M. Zimmer, B. Han, S. Pokutta.}{NeurIPS · EvoRobust Workshop, oral.}
+\paper{2026}{https://arxiv.org/abs/2609.01122}{Optimal Gradient-Norm Minimization in Non-Euclidean Hölder-Smooth Convex Optimization}{\me, M. Shiran, D. Martínez-Rubio, M. Zimmer, S. Pokutta.}{arXiv preprint.}
+\paper{2026}{https://arxiv.org/abs/2603.15914}{The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning}{M. Zimmer, \me, C. Roux, S. Pokutta.}{ICML · AI4Research Workshop, oral.}
+\paper{2026}{https://arxiv.org/abs/2510.13444}{Neural Sum-of-Squares: Certifying the Nonnegativity of Polynomials with Transformers}{\me, C. Spiegel, S. Liu, D. Martínez-Rubio, M. Zimmer, S. Pokutta.}{ICLR.}
+\paper{2025}{https://arxiv.org/abs/2505.23696}{Computational Algebra with Attention: Transformer Oracles for Border Basis Algorithms}{H. Kera*, \me*, Y. Ishihara, M. Zimmer, S. Pokutta (*equal contribution).}{NeurIPS.}
+\paper{2025}{https://arxiv.org/abs/2502.15051}{Approximating Latent Manifolds in Neural Networks via Vanishing Ideals}{\me, M. Zimmer, E. Wirth, S. Pokutta.}{ICML.}
+\href{https://www.pelleriti.org/publications/}{Full publication list at pelleriti.org/publications}
+
+\cvsection{Selected conference posters}
+\entry{Apr 2026}{Neural Sum-of-Squares}{ICLR, Rio de Janeiro.}
+\entry{Dec 2025}{Computational Algebra with Attention}{NeurIPS, San Diego.}
+\entry{Jul 2025}{Approximating Latent Manifolds in Neural Networks via Vanishing Ideals}{ICML, Vancouver.}
+
+\cvsection{Scholarships and awards}
+Scholarship, Studienstiftung des deutschen Volkes.\par
+First prize, Bundeswettbewerb Mathematik.
+\end{document}
