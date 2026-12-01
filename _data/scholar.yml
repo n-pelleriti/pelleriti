@@ -1,0 +1,104 @@
+- title: 'Zero: A Meta-Agent for Mathematical Research'
+  featured: true
+  authors: Nico Pelleriti, Konrad Mundinger, Max Zimmer, Sebastian Pokutta
+  year: 2026
+  paperurl: https://openreview.net/forum?id=yhKgvPCc2w
+  group: Proceedings
+  venue: NeurIPS 2026 · MATH-AI workshop
+
+- title: 'CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research'
+  featured: true
+  authors: Nico Pelleriti, Nicolai Kraus, Alexander May, Sebastian Pokutta
+  year: 2026
+  paperurl: https://openreview.net/forum?id=1Va7bcbAUJ
+  group: Proceedings
+  venue: NeurIPS 2026 · SaTQuML workshop (oral)
+
+- title: 'AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks'
+  authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Yi Xie,
+    Nico Pelleriti, Shiyang Liu, Menghan Lu, Max Zimmer, Brando Miranda, Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian
+    Pokutta, Bo Han
+  year: 2026
+  paperurl: https://arxiv.org/abs/2610.20675
+  codeurl: https://github.com/tmlr-group/AlphaDiana
+  group: Preprints
+  venue: arXiv preprint
+
+- title: 'AlphaDiana: A System for Evaluating Reasoning Agents'
+  authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Menghan
+    Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda, Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian
+    Pokutta, Bo Han
+  year: 2026
+  paperurl: https://openreview.net/forum?id=YJFEscNgMe
+  codeurl: https://github.com/tmlr-group/AlphaDiana
+  group: Proceedings
+  venue: NeurIPS 2026 · MATH-AI workshop
+
+- title: Optimal Gradient-Norm Minimization in Non-Euclidean Hölder-Smooth Convex Optimization
+  authors: Nico Pelleriti, Maryam Shiran, David Martínez-Rubio, Max Zimmer, Sebastian Pokutta
+  year: 2026
+  paperurl: https://arxiv.org/abs/2609.01122
+  group: Preprints
+  venue: arXiv preprint
+
+- title: Learning the Coefficients of the Standard Volatility Forecaster
+  authors: Ulysse Petit-Tichanné, Nico Pelleriti, Max Zimmer, Sebastian Pokutta
+  year: 2026
+  paperurl: https://scholar.google.com/citations?view_op=view_citation&user=Vys0P9MAAAAJ&citation_for_view=Vys0P9MAAAAJ%3AWF5omc3nYNoC
+  link_label: Scholar
+  group: Proceedings
+  venue: NeurIPS 2026 · TS-LIMITS workshop
+
+- title: When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty
+  authors: Nicolas Leins, Nico Pelleriti, Jana Gonnermann-Müller, Sebastian Pokutta
+  year: 2026
+  paperurl: https://arxiv.org/abs/2608.00685
+  group: Proceedings
+  venue: NeurIPS 2026 · Resource-Aware Agentic AI workshop
+
+- title: 'Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks'
+  authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Menghan
+    Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda, Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian
+    Pokutta, Bo Han
+  year: 2026
+  paperurl: https://openreview.net/pdf/da65207e317316d78e5e20665578e84bde47de19.pdf
+  codeurl: https://github.com/tmlr-group/AlphaDiana
+  group: Proceedings
+  venue: ICML 2026 · AI4Math workshop
+
+- title: What Do Evolutionary Coding Agents Evolve?
+  featured: true
+  authors: Nico Pelleriti, Sree Harsha Nelaturu, Zhanke Zhou, Zongze Li, Max Zimmer, Bo Han, Sebastian Pokutta
+  year: 2026
+  paperurl: https://arxiv.org/abs/2605.20086
+  group: Proceedings
+  venue: NeurIPS 2026 · EvoRobust workshop (oral)
+
+- title: 'The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning'
+  authors: Max Zimmer, Nico Pelleriti, Christophe Roux, Sebastian Pokutta
+  year: 2026
+  paperurl: https://arxiv.org/abs/2603.15914
+  group: Proceedings
+  venue: ICML 2026 · AI4Research workshop
+
+- title: When Does Sparsity Mitigate the Curse of Depth in LLMs
+  authors: Dilxat Muhtar, Xinyuan Song, Sebastian Pokutta, Max Zimmer, Nico Pelleriti, Thomas Hofmann, Shiwei Liu
+  year: 2026
+  paperurl: https://arxiv.org/abs/2603.15389
+  group: Proceedings
+  venue: ICML 2026
+
+- publication: /publication/2025-10-15-neural-sum-of-squares
+  year: 2026
+  group: Proceedings
+  venue: ICLR 2026
+
+- publication: /publication/2025-12-01-computational-algebra-attention
+  year: 2025
+  group: Proceedings
+  venue: NeurIPS 2025
+
+- publication: /publication/2025-07-01-latent-manifolds-vanishing-ideals
+  year: 2025
+  group: Proceedings
+  venue: ICML 2025

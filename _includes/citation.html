@@ -1,0 +1,26 @@
+{% assign paper = include.record %}
+{% if include.record.publication %}
+  {% assign paper = site.publications | where: 'url', include.record.publication | first %}
+{% endif %}
+<li class="entry" data-authors="{{ paper.authors | escape }}">
+  <span class="citation-year">{{ include.record.year }}</span>
+  <div>
+    <a class="paper-title" href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a>
+    <p class="byline">
+      {%- assign authors = paper.authors | split: ', ' -%}
+      {%- for author in authors -%}
+        {%- assign parts = author | split: ' ' -%}
+        {%- for part in parts -%}
+          {%- if forloop.last -%}{{ part | escape }}{%- else -%}{{ part | slice: 0 }}.{{ ' ' }}{%- endif -%}
+        {%- endfor -%}
+        {%- unless forloop.last -%},{{ ' ' }}{%- endunless -%}
+      {%- endfor -%}
+    </p>
+    <p class="venue">{{ include.record.venue }}</p>
+    <div class="citation-links">
+      {% if paper.link_label %}{% assign label = paper.link_label %}{% elsif paper.paperurl contains 'arxiv.org' %}{% assign label = 'arXiv' %}{% else %}{% assign label = 'OpenReview' %}{% endif %}
+      <a href="{{ paper.paperurl | escape }}">{{ label }}</a>
+      {% if paper.codeurl %}<a href="{{ paper.codeurl }}">Code</a>{% endif %}
+    </div>
+  </div>
+</li>

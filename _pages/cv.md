@@ -1,23 +1,24 @@
 ---
-layout: archive
-title: "CV"
-permalink: /cv/
-author_profile: true
+layout: profile
 redirect_from:
   - /resume
+title: CV
+permalink: /cv/
 ---
+<article class="reading" markdown="1">
 
-{% include base_path %}
+# Curriculum vitae
 
 Education
-======
+------
 * **Ph.D. in Mathematics**, Technical University of Berlin (2025 - Present)
 
-* **M.Sc. in Mathematics**, Technical University of Berlin,, 2025
+* **M.Sc. in Mathematics**, Technical University of Berlin, 2025
 
 * **B.Sc. in Mathematics**, Technical University of Berlin, 2024
 
 Work Experience
-======
+------
 * **Student Researcher**, Zuse Institute Berlin (ZIB) (2023 - 2025)
 
+</article>

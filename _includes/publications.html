@@ -1,0 +1,20 @@
+<{{ include.heading }} id="research-title">Publications</{{ include.heading }}>
+<div class="publication-filter" hidden>
+  <label for="paper-search">Filter</label>
+  <input id="paper-search" type="search" placeholder="Title, author, venue, year" autocomplete="off">
+  <output for="paper-search" aria-live="polite"></output>
+</div>
+{% assign groups = 'Proceedings|Preprints|Other records' | split: '|' %}
+{% for group in groups %}
+  {% assign records = site.data.scholar | where: 'group', group %}
+  {% if records.size == 0 %}{% continue %}{% endif %}
+  <section class="publication-group" aria-labelledby="group-{{ forloop.index }}">
+    <{{ include.subheading }} class="group-title" id="group-{{ forloop.index }}">{{ group }}</{{ include.subheading }}>
+    <ul class="citations">
+      {% for record in records %}
+        {% include citation.html record=record %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+<script defer src="/assets/publications.js"></script>

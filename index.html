@@ -1,0 +1,51 @@
+---
+layout: profile
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+<section class="intro" aria-labelledby="name">
+  <div class="portrait">
+    <img src="/images/portrait.jpg" width="224" height="224" alt="Portrait of Nico Pelleriti">
+  </div>
+  <div class="bio">
+    <div class="profile-heading">
+      <h1 id="name">Nico Pelleriti</h1>
+      <nav class="contact-links" aria-label="Contact and profiles">
+        <a href="mailto:pelleriti@zib.de" aria-label="Email Nico Pelleriti" title="Email">
+          <svg width="20" height="20" aria-hidden="true"><use href="/assets/contact-icons.svg?v={{ site.time | date: '%s' }}#email"/></svg>
+        </a>
+        <a href="https://github.com/n-pelleriti" aria-label="GitHub" title="GitHub">
+          <svg width="20" height="20" aria-hidden="true"><use href="/assets/contact-icons.svg?v={{ site.time | date: '%s' }}#github"/></svg>
+        </a>
+        <a href="https://scholar.google.com/citations?user=Vys0P9MAAAAJ" aria-label="Google Scholar" title="Google Scholar">
+          <svg width="20" height="20" aria-hidden="true"><use href="/assets/contact-icons.svg?v={{ site.time | date: '%s' }}#scholar"/></svg>
+        </a>
+      </nav>
+    </div>
+    <p>I’m a PhD student with <a href="https://iol.zib.de/research/iol-learn.html">iol.LEARN</a> at Zuse Institute Berlin and TU Berlin, advised by <a href="https://www.pokutta.com/">Sebastian Pokutta</a>. My research focuses on agentic AI and optimization.</p>
+    <p>In particular, I am interested in open-endedness in scientific discovery. How can we build agents that pursue questions we didn’t think to ask and teach us what they learn?</p>
+  </div>
+</section>
+
+<section id="research" class="section" aria-labelledby="research-title">
+  <h2 id="research-title">Featured research</h2>
+  <ul class="citations">
+    {% assign featured = site.data.scholar | where: 'featured', true %}
+    {% for record in featured %}
+      {% include citation.html record=record %}
+    {% endfor %}
+  </ul>
+  <a class="all-publications" href="/publications/">All {{ site.data.scholar.size }} publications</a>
+</section>
+
+<section id="blog" class="section" aria-labelledby="blog-title">
+  <h2 id="blog-title">Blog</h2>
+  {% for post in site.posts %}
+  <article class="blog-post">
+    <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+    <h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3>
+  </article>
+  {% endfor %}
+</section>
