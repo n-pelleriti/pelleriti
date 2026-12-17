@@ -6,6 +6,27 @@
   group: Preprints
   venue: arXiv preprint
 
+- title: 'CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research'
+  featured: true
+  authors: Nico Pelleriti, Nicolai Kraus, Alexander May, Sebastian Pokutta
+  year: 2027
+  paperurl: https://openreview.net/forum?id=hJzQAj5BWv
+  links:
+    - label: Workshop version
+      url: https://openreview.net/forum?id=1Va7bcbAUJ
+  group: Proceedings
+  venue: ICLR 2027 · NeurIPS 2026 SaTQuML workshop (oral)
+
+- title: 'AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks'
+  authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Yi Xie,
+    Nico Pelleriti, Shiyang Liu, Menghan Lu, Max Zimmer, Brando Miranda, Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian
+    Pokutta, Bo Han
+  year: 2027
+  paperurl: https://arxiv.org/abs/2610.20675
+  codeurl: https://github.com/tmlr-group/AlphaDiana
+  group: Proceedings
+  venue: ICLR 2027
+
 - title: 'Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools'
   featured: true
   authors: Nico Pelleriti, Konrad Plato, Max Zimmer, Sebastian Pokutta
@@ -20,24 +41,6 @@
   paperurl: https://openreview.net/forum?id=yhKgvPCc2w
   group: Proceedings
   venue: NeurIPS 2026 · MATH-AI workshop
-
-- title: 'CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research'
-  featured: true
-  authors: Nico Pelleriti, Nicolai Kraus, Alexander May, Sebastian Pokutta
-  year: 2026
-  paperurl: https://openreview.net/forum?id=1Va7bcbAUJ
-  group: Proceedings
-  venue: NeurIPS 2026 · SaTQuML workshop (oral)
-
-- title: 'AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks'
-  authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Yi Xie,
-    Nico Pelleriti, Shiyang Liu, Menghan Lu, Max Zimmer, Brando Miranda, Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian
-    Pokutta, Bo Han
-  year: 2026
-  paperurl: https://arxiv.org/abs/2610.20675
-  codeurl: https://github.com/tmlr-group/AlphaDiana
-  group: Preprints
-  venue: arXiv preprint
 
 - title: 'AlphaDiana: A System for Evaluating Reasoning Agents'
   authors: Zhanke Zhou, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu, Jinbo Hu, Menghan

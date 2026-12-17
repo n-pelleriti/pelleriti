@@ -23,6 +23,9 @@
     <div class="citation-links">
       {% if paper.link_label %}{% assign label = paper.link_label %}{% elsif paper.paperurl contains 'arxiv.org' %}{% assign label = 'arXiv' %}{% else %}{% assign label = 'OpenReview' %}{% endif %}
       <a href="{{ paper.paperurl | escape }}">{{ label }}</a>
+      {% for link in paper.links %}
+        <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
+      {% endfor %}
       {% if paper.codeurl %}<a href="{{ paper.codeurl }}">Code</a>{% endif %}
     </div>
   </div>
