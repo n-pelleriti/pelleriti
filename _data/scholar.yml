@@ -1,4 +1,4 @@
-- title: 'A Superquadratic Lower Bound on the Extension Complexity of the Spanning Tree Polytope'
+- title: 'A Near-Cubic Lower Bound on the Extension Complexity of the Spanning Tree Polytope'
   featured: true
   authors: Nico Pelleriti, Sebastian Pokutta
   year: 2026
@@ -6,8 +6,15 @@
   group: Preprints
   venue: arXiv preprint
 
-- title: 'Zero: A Meta-Agent for Mathematical Research'
+- title: 'Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools'
   featured: true
+  authors: Nico Pelleriti, Konrad Plato, Max Zimmer, Sebastian Pokutta
+  year: 2026
+  paperurl: https://arxiv.org/abs/2612.25223
+  group: Preprints
+  venue: arXiv preprint
+
+- title: 'Zero: A Meta-Agent for Mathematical Research'
   authors: Nico Pelleriti, Konrad Mundinger, Max Zimmer, Sebastian Pokutta
   year: 2026
   paperurl: https://openreview.net/forum?id=yhKgvPCc2w
@@ -81,6 +88,7 @@
   paperurl: https://arxiv.org/abs/2605.20086
   group: Proceedings
   venue: NeurIPS 2026 · EvoRobust workshop (oral)
+  award: Google Best Paper Award
 
 - title: 'The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning'
   authors: Max Zimmer, Nico Pelleriti, Christophe Roux, Sebastian Pokutta

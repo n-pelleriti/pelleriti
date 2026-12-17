@@ -1,16 +1,22 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: profile
+title: Selected talks
 permalink: /talks/
-author_profile: true
 ---
-
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+<section class="catalog-page" aria-labelledby="talks-title">
+  <h1 id="talks-title">{{ page.title }}</h1>
+  <ul class="citations talks">
+    {% for talk in site.data.talks %}
+      <li class="entry">
+        <span class="citation-year">{{ talk.date }}</span>
+        <div>
+          <h2 class="paper-title">{{ talk.title | escape }}</h2>
+          <p class="byline">{{ talk.venue | escape }}</p>
+          {% if talk.program %}
+            <div class="citation-links"><a href="{{ talk.program | escape }}">Workshop program</a></div>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

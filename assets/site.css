@@ -198,6 +198,7 @@ footer {
 }
 .all-publications { display: inline-block; margin-top: .75rem; color: var(--blue); }
 .citations { list-style: none; margin: 0; padding: 0; }
+.talks .entry { grid-template-columns: 10ch minmax(0, 1fr); }
 .entry {
   display: grid;
   grid-template-columns: 4ch minmax(0, 1fr);
@@ -207,6 +208,8 @@ footer {
 }
 .citation-year, .byline, .venue, .citation-links { font-size: .875rem; line-height: 1.45; }
 .citation-year, .venue { color: var(--muted); }
+.venue .award { display: inline-block; color: var(--ink); }
+.venue .award::before { content: "★ "; color: var(--blue); }
 .paper-title { font-size: 1rem; line-height: 1.35; font-weight: 600; }
 .byline { margin: .15rem 0; color: #c7cacc; }
 .citation-links { display: flex; gap: 1rem; margin-top: .25rem; color: var(--blue); }
@@ -237,6 +240,7 @@ footer { border-top: 1px solid var(--rule); padding: 1.4rem 0 2rem; flex-wrap: w
 }
 
 @media (max-width: 32rem) {
+  .talks .entry { grid-template-columns: 1fr; gap: .25rem; }
   .bio { display: contents; }
   .profile-heading { grid-row: 1; grid-column: 1 / -1; margin: 0; }
   .portrait { grid-row: 2; }
